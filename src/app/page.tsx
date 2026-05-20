@@ -57,17 +57,17 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "motorcycle-1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-v92hcmbn.jpg",          imageAlt: "Motorcycle 1"},
+          id: "motorcycle-1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317362638-z5rsy1e2.jpg",          imageAlt: "Motorcycle 1"},
         {
-          id: "motorcycle-2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-rmltgrk4.jpg",          imageAlt: "Motorcycle 2"},
+          id: "motorcycle-2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-v92hcmbn.jpg",          imageAlt: "Motorcycle 2"},
         {
-          id: "motorcycle-3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-6uzb1vde.jpg",          imageAlt: "Motorcycle 3"},
+          id: "motorcycle-3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-rmltgrk4.jpg",          imageAlt: "Motorcycle 3"},
         {
-          id: "motorcycle-4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123986-t725erfk.jpg",          imageAlt: "Motorcycle 4"},
+          id: "motorcycle-4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-6uzb1vde.jpg",          imageAlt: "Motorcycle 4"},
         {
-          id: "h5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg",          imageAlt: "Tire Service"},
+          id: "motorcycle-5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123986-t725erfk.jpg",          imageAlt: "Motorcycle 5"},
         {
-          id: "h6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-27f17bwg.jpg",          imageAlt: "Engine Diagnostic"},
+          id: "motorcycle-6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg",          imageAlt: "Motorcycle 6"},
       ]}
     />
   </div>
