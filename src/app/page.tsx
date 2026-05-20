@@ -57,17 +57,17 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
+          id: "motorcycle-main",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg",          imageAlt: "Custom Motorcycle"},
+        { 
           id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316591320-wk1xyxbs.jpg",          imageAlt: "Motorcycle Service"},
-        {
+        { 
           id: "h2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=1",          imageAlt: "Bike Maintenance"},
-        {
+        { 
           id: "h3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=1",          imageAlt: "Performance Tuning"},
-        {
+        { 
           id: "h4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-27f17bwg.jpg",          imageAlt: "Engine Diagnostic"},
-        {
+        { 
           id: "h5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg",          imageAlt: "Tire Service"},
-        {
-          id: "h6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266625-sb9o2yyc.jpg",          imageAlt: "Race Prep"},
       ]}
     />
   </div>
@@ -81,7 +81,7 @@ export default function LandingPage() {
         {
           text: "Contact Preston",          href: "#contact"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg"
     />
   </div>
 
@@ -124,15 +124,6 @@ export default function LandingPage() {
         {
           id: "3",          name: "Mike J.",          handle: "@racer",          testimonial: "Great suspension tuning. He really knows his stuff.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=4"},
-        {
-          id: "4",          name: "Chris B.",          handle: "@daily",          testimonial: "Consistent, professional, and knowledgeable. My go-to tech.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=4"},
-        {
-          id: "5",          name: "Jessica L.",          handle: "@street",          testimonial: "Super professional and very fair pricing. Thanks Preston!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=4"},
-        {
-          id: "6",          name: "David W.",          handle: "@track",          testimonial: "Race-level expertise for my street bike. Unmatched service.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=5"},
       ]}
       showRating={true}
       title="Rider Approved"
@@ -196,7 +187,7 @@ export default function LandingPage() {
       textarea={{
         name: "message",        placeholder: "How can we help?",        rows: 4,
       }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=5"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg"
     />
   </div>
 
