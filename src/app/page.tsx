@@ -57,7 +57,7 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=1",          imageAlt: "Motorcycle Service"},
+          id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316591320-wk1xyxbs.jpg",          imageAlt: "Motorcycle Service"},
         {
           id: "h2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=1",          imageAlt: "Bike Maintenance"},
         {
