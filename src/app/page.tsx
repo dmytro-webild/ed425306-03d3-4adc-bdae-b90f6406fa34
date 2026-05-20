@@ -57,11 +57,11 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg",          imageAlt: "Motorcycle Service"},
+          id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=1",          imageAlt: "Motorcycle Service"},
         {
-          id: "h2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg",          imageAlt: "Bike Maintenance"},
+          id: "h2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=1",          imageAlt: "Bike Maintenance"},
         {
-          id: "h3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg",          imageAlt: "Performance Tuning"},
+          id: "h3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=1",          imageAlt: "Performance Tuning"},
         {
           id: "h4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-27f17bwg.jpg",          imageAlt: "Engine Diagnostic"},
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
         {
           text: "Contact Preston",          href: "#contact"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=2"
     />
   </div>
 
@@ -94,15 +94,15 @@ export default function LandingPage() {
         {
           id: "f1",          title: "Oil & Filter Change",          author: "Pro Service",          description: "High-quality fluids and filters for long engine life.",          tags: [
             "Maintenance"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=2"},
         {
           id: "f2",          title: "Tire Mount & Balance",          author: "Pro Service",          description: "Professional mounting and high-precision wheel balancing.",          tags: [
             "Safety"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=2"},
         {
           id: "f3",          title: "Suspension Tuning",          author: "Pro Service",          description: "Customized setup for your handling preferences.",          tags: [
             "Performance"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=3"},
       ]}
       title="Comprehensive Services"
       description="Professional maintenance tailored for street and track performance."
@@ -117,22 +117,22 @@ export default function LandingPage() {
       testimonials={[
         {
           id: "1",          name: "Alex R.",          handle: "@biker",          testimonial: "Preston is the best mechanic in town. My bike runs better than ever.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=3"},
         {
           id: "2",          name: "Sarah M.",          handle: "@rider",          testimonial: "Trustworthy service and fast turnaround. Highly recommended.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=3"},
         {
           id: "3",          name: "Mike J.",          handle: "@racer",          testimonial: "Great suspension tuning. He really knows his stuff.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=4"},
         {
           id: "4",          name: "Chris B.",          handle: "@daily",          testimonial: "Consistent, professional, and knowledgeable. My go-to tech.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=4"},
         {
           id: "5",          name: "Jessica L.",          handle: "@street",          testimonial: "Super professional and very fair pricing. Thanks Preston!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=4"},
         {
           id: "6",          name: "David W.",          handle: "@track",          testimonial: "Race-level expertise for my street bike. Unmatched service.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=5"},
       ]}
       showRating={true}
       title="Rider Approved"
@@ -196,7 +196,7 @@ export default function LandingPage() {
       textarea={{
         name: "message",        placeholder: "How can we help?",        rows: 4,
       }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=5"
     />
   </div>
 
