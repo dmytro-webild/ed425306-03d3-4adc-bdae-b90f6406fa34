@@ -57,7 +57,7 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "motorcycle-main",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg",          imageAlt: "Custom Motorcycle"},
+          id: "motorcycle-main",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=1",          imageAlt: "Custom Motorcycle"},
         { 
           id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316591320-wk1xyxbs.jpg",          imageAlt: "Motorcycle Service"},
         { 
@@ -81,7 +81,7 @@ export default function LandingPage() {
         {
           text: "Contact Preston",          href: "#contact"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=2"
     />
   </div>
 
@@ -187,7 +187,7 @@ export default function LandingPage() {
       textarea={{
         name: "message",        placeholder: "How can we help?",        rows: 4,
       }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=3"
     />
   </div>
 
