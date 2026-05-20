@@ -39,7 +39,7 @@ export default function LandingPage() {
       ]}
       brandName="Palmer Racing"
       button={{
-        text: "Call Now",        href: "tel:334-560-4968"}}
+        text: "334-560-4968",        href: "tel:334-560-4968"}}
     />
   </div>
 
@@ -48,10 +48,10 @@ export default function LandingPage() {
       background={{
         variant: "rotated-rays-static"}}
       title="Professional Motorcycle Technician in Huntsville"
-      description="Expert diagnostics, maintenance, and high-performance upgrades by Preston Palmer at Palmer Racing. Get your ride back on the road today."
+      description="Serving the Huntsville area with expert diagnostics, maintenance, and high-performance upgrades by Preston Palmer at Palmer Racing. Get your ride back on the road today. Reach us directly at 334-560-4968."
       buttons={[
         {
-          text: "Call Now",          href: "tel:334-560-4968"},
+          text: "Call 334-560-4968",          href: "tel:334-560-4968"},
         {
           text: "Get a Quote",          href: "#contact"},
       ]}
@@ -75,8 +75,8 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <MediaAbout
       useInvertedBackground={false}
-      title="Expert Care for Your Motorcycle"
-      description="Preston Palmer brings years of dedicated racing and mechanical experience to every service job. From routine maintenance to complex engine troubleshooting, we treat your motorcycle like our own race bike. Located right here in Huntsville, AL, we ensure precision and reliability."
+      title="Expert Care in Huntsville, AL"
+      description="Preston Palmer brings years of dedicated racing and mechanical experience to every service job. Based locally in the Huntsville area, we provide professional care from routine maintenance to complex engine troubleshooting. Call us at 334-560-4968 to discuss your needs."
       buttons={[
         {
           text: "Contact Preston",          href: "#contact"},
@@ -105,7 +105,7 @@ export default function LandingPage() {
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=3"},
       ]}
       title="Comprehensive Services"
-      description="Professional maintenance tailored for street and track performance."
+      description="Professional maintenance tailored for street and track performance in Huntsville."
     />
   </div>
 
@@ -127,7 +127,7 @@ export default function LandingPage() {
       ]}
       showRating={true}
       title="Rider Approved"
-      description="Hear what our local Huntsville riders say."
+      description="Hear what our local Huntsville riders say about Preston's expert work."
     />
   </div>
 
@@ -146,7 +146,7 @@ export default function LandingPage() {
           id: "m3",          value: "10+",          description: "Years Experience"},
       ]}
       title="Reliability You Can Trust"
-      description="Proven performance for your motorcycle service needs."
+      description="Proven performance for your motorcycle service needs in the Huntsville area."
     />
   </div>
 
@@ -163,7 +163,7 @@ export default function LandingPage() {
           id: "q3",          title: "Do you offer race prep services?",          content: "Absolutely, Palmer Racing specializes in track and race preparations."},
       ]}
       title="Frequently Asked Questions"
-      description="Common questions about our motorcycle services."
+      description="Common questions about our motorcycle services in Huntsville."
       faqsAnimation="slide-up"
     />
   </div>
@@ -172,7 +172,7 @@ export default function LandingPage() {
       <ContactSplitForm
       useInvertedBackground={false}
       title="Get a Quote"
-      description="Call us at 334-560-4968 or submit your details and we'll be in touch."
+      description="Call us directly at 334-560-4968 or submit your details and we'll be in touch to get your bike serviced in the Huntsville area."
       inputs={[
         {
           name: "name",          type: "text",          placeholder: "Your Name",          required: true,
