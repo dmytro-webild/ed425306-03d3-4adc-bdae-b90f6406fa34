@@ -76,27 +76,27 @@ export default function LandingPage() {
         },
         {
           id: "h2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg?_wi=1",
           imageAlt: "Bike Maintenance",
         },
         {
           id: "h3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266625-sb9o2yyc.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266625-sb9o2yyc.jpg?_wi=1",
           imageAlt: "Performance Tuning",
         },
         {
           id: "h4",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-girl-with-long-hair-garage-repairing-motorcycle_1321-1391.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-girl-with-long-hair-garage-repairing-motorcycle_1321-1391.jpg?_wi=1",
           imageAlt: "Engine Diagnostic",
         },
         {
           id: "h5",
-          imageSrc: "http://img.b2bpic.net/free-photo/repairing-bicycle-wheel_1098-15534.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/repairing-bicycle-wheel_1098-15534.jpg?_wi=1",
           imageAlt: "Tire Service",
         },
         {
           id: "h6",
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-redhead-male-jeans-coverall-working-with-bicycle-wheel-repair-shop-worker-removes-bicycle-tire-workshop_613910-19567.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-redhead-male-jeans-coverall-working-with-bicycle-wheel-repair-shop-worker-removes-bicycle-tire-workshop_613910-19567.jpg?_wi=1",
           imageAlt: "Race Prep",
         },
       ]}
@@ -114,7 +114,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg?_wi=2"
     />
   </div>
 
@@ -132,7 +132,7 @@ export default function LandingPage() {
           tags: [
             "Maintenance",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-girl-with-long-hair-garage-repairing-motorcycle_1321-1391.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-girl-with-long-hair-garage-repairing-motorcycle_1321-1391.jpg?_wi=2",
         },
         {
           id: "f2",
@@ -142,7 +142,7 @@ export default function LandingPage() {
           tags: [
             "Safety",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/repairing-bicycle-wheel_1098-15534.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/repairing-bicycle-wheel_1098-15534.jpg?_wi=2",
         },
         {
           id: "f3",
@@ -152,7 +152,7 @@ export default function LandingPage() {
           tags: [
             "Performance",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-redhead-male-jeans-coverall-working-with-bicycle-wheel-repair-shop-worker-removes-bicycle-tire-workshop_613910-19567.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-redhead-male-jeans-coverall-working-with-bicycle-wheel-repair-shop-worker-removes-bicycle-tire-workshop_613910-19567.jpg?_wi=2",
         },
       ]}
       title="Comprehensive Services"
@@ -306,7 +306,7 @@ export default function LandingPage() {
         placeholder: "How can we help?",
         rows: 4,
       }}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266625-sb9o2yyc.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266625-sb9o2yyc.jpg?_wi=2"
     />
   </div>
 
