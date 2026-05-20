@@ -57,17 +57,17 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "motorcycle-main",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=1",          imageAlt: "Custom Motorcycle"},
-        { 
-          id: "h1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316591320-wk1xyxbs.jpg",          imageAlt: "Motorcycle Service"},
-        { 
-          id: "h2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=1",          imageAlt: "Bike Maintenance"},
-        { 
-          id: "h3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=1",          imageAlt: "Performance Tuning"},
-        { 
-          id: "h4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-27f17bwg.jpg",          imageAlt: "Engine Diagnostic"},
-        { 
+          id: "motorcycle-1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-v92hcmbn.jpg",          imageAlt: "Motorcycle 1"},
+        {
+          id: "motorcycle-2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-rmltgrk4.jpg",          imageAlt: "Motorcycle 2"},
+        {
+          id: "motorcycle-3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-6uzb1vde.jpg",          imageAlt: "Motorcycle 3"},
+        {
+          id: "motorcycle-4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123986-t725erfk.jpg",          imageAlt: "Motorcycle 4"},
+        {
           id: "h5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg",          imageAlt: "Tire Service"},
+        {
+          id: "h6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-27f17bwg.jpg",          imageAlt: "Engine Diagnostic"},
       ]}
     />
   </div>
