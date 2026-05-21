@@ -142,6 +142,7 @@ export default function LandingPage() {
         { name: "phone", type: "tel", placeholder: "Phone Number", required: true },
       ]}
       textarea={{ name: "message", placeholder: "How can we help?", rows: 4 }}
+      onSubmit={(data) => window.location.href = 'mailto:palmertracksideservice@gmail.com'}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=3"
     />
   </div>
