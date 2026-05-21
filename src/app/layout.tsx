@@ -10,8 +10,8 @@ import { Public_Sans } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Palmer Racing | Professional Motorcycle Service Huntsville',
-  description: 'Professional motorcycle technician providing expert diagnostics, maintenance, and performance upgrades in Huntsville, AL. Get a quote today.',
+  title: "Palmer Racing | Professional Motorcycle Service Huntsville",
+  description: "Professional motorcycle technician providing expert diagnostics, maintenance, and performance upgrades in Huntsville, AL. Get a quote today.",
   keywords: ["motorcycle technician, Huntsville motorcycle service, bike repair, performance tuning, Palmer Racing"],
   openGraph: {
     "title": "Palmer Racing | Professional Motorcycle Service Huntsville",
