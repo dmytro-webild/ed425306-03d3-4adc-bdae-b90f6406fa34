@@ -9,7 +9,7 @@ import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
 import MediaAbout from '@/components/sections/about/MediaAbout';
 import MetricCardTwo from '@/components/sections/metrics/MetricCardTwo';
-import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
+import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 
 export default function LandingPage() {
@@ -28,45 +28,33 @@ export default function LandingPage() {
     >
       <ReactLenis root>
   <div id="nav" data-section="nav">
-      <NavbarLayoutFloatingInline
+      <NavbarLayoutFloatingOverlay
       navItems={[
-        {
-          name: "Home",          id: "hero"},
-        {
-          name: "Services",          id: "features"},
-        {
-          name: "Contact",          id: "contact"},
+        { name: "Home", id: "hero" },
+        { name: "Services", id: "features" },
+        { name: "Contact", id: "contact" },
       ]}
       brandName="Palmer Racing"
-      button={{
-        text: "334-560-4968",        href: "tel:334-560-4968"}}
+      button={{ text: "334-560-4968", href: "tel:334-560-4968" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroBillboardRotatedCarousel
-      background={{
-        variant: "rotated-rays-static"}}
+      background={{ variant: "rotated-rays-static" }}
       title="Professional Motorcycle Technician in Huntsville"
       description="Serving the Huntsville area with expert diagnostics, maintenance, and high-performance upgrades by Preston Palmer at Palmer Racing. Get your ride back on the road today. Reach us directly at 334-560-4968."
       buttons={[
-        {
-          text: "Call 334-560-4968",          href: "tel:334-560-4968"},
-        {
-          text: "Get a Quote",          href: "#contact"},
+        { text: "Call 334-560-4968", href: "tel:334-560-4968" },
+        { text: "Get a Quote", href: "#contact" },
       ]}
       carouselItems={[
         { id: "user-image", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779340820982-9lsr7l22.jpg", imageAlt: "Featured motorcycle" },
-        {
-          id: "motorcycle-1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317362638-z5rsy1e2.jpg",          imageAlt: "Motorcycle 1"},
-        {
-          id: "motorcycle-2",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-v92hcmbn.jpg",          imageAlt: "Motorcycle 2"},
-        {
-          id: "motorcycle-3",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-rmltgrk4.jpg",          imageAlt: "Motorcycle 3"},
-        {
-          id: "motorcycle-4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-6uzb1vde.jpg",          imageAlt: "Motorcycle 4"},
-        {
-          id: "motorcycle-5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123986-t725erfk.jpg",          imageAlt: "Motorcycle 5"},
+        { id: "motorcycle-1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317362638-z5rsy1e2.jpg", imageAlt: "Motorcycle 1" },
+        { id: "motorcycle-2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-v92hcmbn.jpg", imageAlt: "Motorcycle 2" },
+        { id: "motorcycle-3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-rmltgrk4.jpg", imageAlt: "Motorcycle 3" },
+        { id: "motorcycle-4", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-6uzb1vde.jpg", imageAlt: "Motorcycle 4" },
+        { id: "motorcycle-5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123986-t725erfk.jpg", imageAlt: "Motorcycle 5" },
       ]}
     />
   </div>
@@ -76,10 +64,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Expert Care in Huntsville, AL"
       description="Preston Palmer brings years of dedicated racing and mechanical experience to every service job. Based locally in the Huntsville area, we provide professional care from routine maintenance to complex engine troubleshooting. Call us at 334-560-4968 to discuss your needs."
-      buttons={[
-        {
-          text: "Contact Preston",          href: "#contact"},
-      ]}
+      buttons={[{ text: "Contact Preston", href: "#contact" }]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=2"
     />
   </div>
@@ -90,18 +75,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       features={[
-        {
-          id: "f1",          title: "Oil & Filter Change",          author: "Pro Service",          description: "High-quality fluids and filters for long engine life.",          tags: [
-            "Maintenance"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=2"},
-        {
-          id: "f2",          title: "Tire Mount & Balance",          author: "Pro Service",          description: "Professional mounting and high-precision wheel balancing.",          tags: [
-            "Safety"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=2"},
-        {
-          id: "f3",          title: "Suspension Tuning",          author: "Pro Service",          description: "Customized setup for your handling preferences.",          tags: [
-            "Performance"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=3"},
+        { id: "f1", title: "Oil & Filter Change", author: "Pro Service", description: "High-quality fluids and filters for long engine life.", tags: ["Maintenance"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=2" },
+        { id: "f2", title: "Tire Mount & Balance", author: "Pro Service", description: "Professional mounting and high-precision wheel balancing.", tags: ["Safety"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=2" },
+        { id: "f3", title: "Suspension Tuning", author: "Pro Service", description: "Customized setup for your handling preferences.", tags: ["Performance"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=3" },
       ]}
       title="Comprehensive Services"
       description="Professional maintenance tailored for street and track performance in Huntsville."
@@ -114,15 +90,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        {
-          id: "1",          name: "Alex Reynolds",          handle: "@biker",          testimonial: "Preston is the best mechanic in town. My bike runs better than ever.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=3"},
-        {
-          id: "2",          name: "Sarah Miller",          handle: "@rider",          testimonial: "Trustworthy service and fast turnaround. Highly recommended.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=3"},
-        {
-          id: "3",          name: "Mike Johnson",          handle: "@racer",          testimonial: "Great suspension tuning. He really knows his stuff.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=4"},
+        { id: "1", name: "Alex Reynolds", handle: "@biker", testimonial: "Preston is the best mechanic in town. My bike runs better than ever.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=3" },
+        { id: "2", name: "Sarah Miller", handle: "@rider", testimonial: "Trustworthy service and fast turnaround. Highly recommended.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=3" },
+        { id: "3", name: "Mike Johnson", handle: "@racer", testimonial: "Great suspension tuning. He really knows his stuff.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=4" },
       ]}
       showRating={true}
       title="Rider Approved"
@@ -137,12 +107,9 @@ export default function LandingPage() {
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={false}
       metrics={[
-        {
-          id: "m1",          value: "100+",          description: "Bikes Serviced Annually"},
-        {
-          id: "m2",          value: "5/5",          description: "Avg. Customer Rating"},
-        {
-          id: "m3",          value: "10+",          description: "Years Experience"},
+        { id: "m1", value: "100+", description: "Bikes Serviced Annually" },
+        { id: "m2", value: "5/5", description: "Avg. Customer Rating" },
+        { id: "m3", value: "10+", description: "Years Experience" },
       ]}
       title="Reliability You Can Trust"
       description="Proven performance for your motorcycle service needs in the Huntsville area."
@@ -154,12 +121,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       faqs={[
-        {
-          id: "q1",          title: "Do you work on all motorcycle brands?",          content: "Yes, we handle service for most major motorcycle makes and models."},
-        {
-          id: "q2",          title: "How do I schedule an appointment?",          content: "Simply call us at 334-560-4968 or send us an email."},
-        {
-          id: "q3",          title: "Do you offer race prep services?",          content: "Absolutely, Palmer Racing specializes in track and race preparations."},
+        { id: "q1", title: "Do you work on all motorcycle brands?", content: "Yes, we handle service for most major motorcycle makes and models." },
+        { id: "q2", title: "How do I schedule an appointment?", content: "Simply call us at 334-560-4968 or send us an email." },
+        { id: "q3", title: "Do you offer race prep services?", content: "Absolutely, Palmer Racing specializes in track and race preparations." },
       ]}
       title="Frequently Asked Questions"
       description="Common questions about our motorcycle services in Huntsville."
@@ -173,19 +137,11 @@ export default function LandingPage() {
       title="Get a Quote"
       description="Call us directly at 334-560-4968 or submit your details and we'll be in touch to get your bike serviced in the Huntsville area."
       inputs={[
-        {
-          name: "name",          type: "text",          placeholder: "Your Name",          required: true,
-        },
-        {
-          name: "email",          type: "email",          placeholder: "Email Address",          required: true,
-        },
-        {
-          name: "phone",          type: "tel",          placeholder: "Phone Number",          required: true,
-        },
+        { name: "name", type: "text", placeholder: "Your Name", required: true },
+        { name: "email", type: "email", placeholder: "Email Address", required: true },
+        { name: "phone", type: "tel", placeholder: "Phone Number", required: true },
       ]}
-      textarea={{
-        name: "message",        placeholder: "How can we help?",        rows: 4,
-      }}
+      textarea={{ name: "message", placeholder: "How can we help?", rows: 4 }}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=3"
     />
   </div>
@@ -194,24 +150,8 @@ export default function LandingPage() {
       <FooterBaseReveal
       logoText="Palmer Racing"
       columns={[
-        {
-          title: "Services",          items: [
-            {
-              label: "Maintenance",              href: "#"},
-            {
-              label: "Repairs",              href: "#"},
-            {
-              label: "Performance",              href: "#"},
-          ],
-        },
-        {
-          title: "Contact",          items: [
-            {
-              label: "334-560-4968",              href: "tel:334-560-4968"},
-            {
-              label: "palmertracksideservice@gmail.com",              href: "mailto:palmertracksideservice@gmail.com"},
-          ],
-        },
+        { title: "Services", items: [{ label: "Maintenance", href: "#" }, { label: "Repairs", href: "#" }, { label: "Performance", href: "#" }] },
+        { title: "Contact", items: [{ label: "334-560-4968", href: "tel:334-560-4968" }, { label: "palmertracksideservice@gmail.com", href: "mailto:palmertracksideservice@gmail.com" }] },
       ]}
     />
   </div>
