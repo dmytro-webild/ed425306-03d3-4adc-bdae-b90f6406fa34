@@ -115,13 +115,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Alex R.",          handle: "@biker",          testimonial: "Preston is the best mechanic in town. My bike runs better than ever.",          rating: 5,
+          id: "1",          name: "Alex Reynolds",          handle: "@biker",          testimonial: "Preston is the best mechanic in town. My bike runs better than ever.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-ywyiz1rx.jpg?_wi=3"},
         {
-          id: "2",          name: "Sarah M.",          handle: "@rider",          testimonial: "Trustworthy service and fast turnaround. Highly recommended.",          rating: 5,
+          id: "2",          name: "Sarah Miller",          handle: "@rider",          testimonial: "Trustworthy service and fast turnaround. Highly recommended.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-hvk7iqg7.jpg?_wi=3"},
         {
-          id: "3",          name: "Mike J.",          handle: "@racer",          testimonial: "Great suspension tuning. He really knows his stuff.",          rating: 5,
+          id: "3",          name: "Mike Johnson",          handle: "@racer",          testimonial: "Great suspension tuning. He really knows his stuff.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316512495-jxfhj772.jpg?_wi=4"},
       ]}
       showRating={true}
