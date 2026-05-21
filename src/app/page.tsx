@@ -35,7 +35,7 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       brandName="Palmer Racing"
-      button={{ text: "334-560-4968", href: "tel:334-560-4968" }}
+      button={{ text: "334-560-4968", href: "tel:3345604968" }}
     />
   </div>
 
@@ -45,7 +45,7 @@ export default function LandingPage() {
       title="Professional Motorcycle Technician in Huntsville"
       description="Serving the Huntsville area with expert diagnostics, maintenance, and high-performance upgrades by Preston Palmer at Palmer Racing. Get your ride back on the road today. Reach us directly at 334-560-4968."
       buttons={[
-        { text: "Call 334-560-4968", href: "tel:334-560-4968" },
+        { text: "Call 334-560-4968", href: "tel:3345604968" },
         { text: "Get a Quote", href: "#contact" },
       ]}
       carouselItems={[
@@ -64,7 +64,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Expert Care in Huntsville, AL"
       description="Preston Palmer brings years of dedicated racing and mechanical experience to every service job. Based locally in the Huntsville area, we provide professional care from routine maintenance to complex engine troubleshooting. Call us at 334-560-4968 to discuss your needs."
-      buttons={[{ text: "Contact Preston", href: "tel:334-560-4968" }]}
+      buttons={[{ text: "Contact Preston", href: "tel:3345604968" }]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316737206-lig87eqa.jpg?_wi=2"
     />
   </div>
@@ -151,7 +151,7 @@ export default function LandingPage() {
       logoText="Palmer Racing"
       columns={[
         { title: "Services", items: [{ label: "Maintenance", href: "#" }, { label: "Repairs", href: "#" }, { label: "Performance", href: "#" }] },
-        { title: "Contact", items: [{ label: "334-560-4968", href: "tel:334-560-4968" }, { label: "palmertracksideservice@gmail.com", href: "mailto:palmertracksideservice@gmail.com" }] },
+        { title: "Contact", items: [{ label: "334-560-4968", href: "tel:3345604968" }, { label: "palmertracksideservice@gmail.com", href: "mailto:palmertracksideservice@gmail.com" }] },
       ]}
     />
   </div>
