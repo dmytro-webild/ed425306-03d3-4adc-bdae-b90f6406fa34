@@ -56,6 +56,7 @@ export default function LandingPage() {
           text: "Get a Quote",          href: "#contact"},
       ]}
       carouselItems={[
+        { id: "user-image", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779340820982-9lsr7l22.jpg", imageAlt: "Featured motorcycle" },
         {
           id: "motorcycle-1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317362638-z5rsy1e2.jpg",          imageAlt: "Motorcycle 1"},
         {
@@ -66,8 +67,6 @@ export default function LandingPage() {
           id: "motorcycle-4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123985-6uzb1vde.jpg",          imageAlt: "Motorcycle 4"},
         {
           id: "motorcycle-5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779317123986-t725erfk.jpg",          imageAlt: "Motorcycle 5"},
-        {
-          id: "motorcycle-6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3E097zPHithie3Xm0RnC1YZ8Thu/uploaded-1779316266624-auvr161k.jpg",          imageAlt: "Motorcycle 6"},
       ]}
     />
   </div>
